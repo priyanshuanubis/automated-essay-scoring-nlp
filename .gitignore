@@ -1,0 +1,21 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw competition data & large archives (exclude from Git)
+*.csv
+*.zip
+data/
+!sample_submission.csv
+
+# Generated pipeline outputs (reproducible via python -m src.pipeline)
+outputs/
+catboost_info/
